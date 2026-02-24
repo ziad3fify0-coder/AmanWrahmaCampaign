@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الشكاوى والمقترحات - حملة أمان ورحمة</title>
+  <link rel="stylesheet" href="/css/contact.css">
+</head>
+<body>
+  <div class="contact-container">
+    <div class="background">
+      <div class="overlay"></div>
+    </div>
+
+    <div class="contact-content">
+      <h1>الشكاوى والمقترحات</h1>
+      <p>صوتك يهمنا. شاركنا أفكارك لتحسين بيئتنا المدرسية أو أي مشكلة تواجهك لنعمل معاً على حلها.</p>
+
+      <div class="grid">
+        <!-- Contact Info Panel -->
+        <div class="info-panel">
+          <h3>معلومات التواصل</h3>
+          <div class="info-item">
+            📞 <span>رقم هاتف مسؤول الحملة: <b dir="ltr">00000000000</b></span>
+          </div>
+          <div class="info-item">
+            📧 <span>البريد الإلكتروني: <b dir="ltr">admin@aman-rahma.school</b></span>
+          </div>
+          <p class="hours">نحن متواجدون للرد على استفساراتكم خلال ساعات الدوام المدرسي من الأحد إلى الخميس.</p>
+        </div>
+
+        <!-- Form Panel -->
+        <div class="form-panel">
+          <form id="contactForm">
+            <div class="input-group">
+              <label>الاسم الكامل</label>
+              <input type="text" id="name" placeholder="أدخل اسمك">
+              <span class="error" id="nameError"></span>
+            </div>
+
+            <div class="input-group">
+              <label>الصف الدراسي</label>
+              <input type="text" id="grade" placeholder="مثال: الأول الثانوي">
+              <span class="error" id="gradeError"></span>
+            </div>
+
+            <div class="input-group">
+              <label>نوع الرسالة</label>
+              <div class="radio-group">
+                <label>
+                  <input type="radio" name="type" value="اقتراح" checked> اقتراح للتحسين
+                </label>
+                <label>
+                  <input type="radio" name="type" value="شكوى"> تقديم شكوى
+                </label>
+                <span class="error" id="typeError"></span>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label>نص الرسالة</label>
+              <textarea id="message" rows="5" placeholder="اكتب رسالتك هنا بالتفصيل..."></textarea>
+              <span class="error" id="messageError"></span>
+            </div>
+
+            <button type="submit">إرسال عبر البريد الإلكتروني ✉️</button>
+            <p class="note">سيتم فتح تطبيق البريد الإلكتروني الافتراضي الخاص بك لإرسال هذه الرسالة.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/contact.js"></script>
+</body>
+</html>

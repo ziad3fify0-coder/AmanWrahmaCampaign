@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.background {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=2000&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+
+.gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  mix-blend-mode: multiply;
+}
+
+.login-card {
+  position: relative;
+  z-index: 10;
+  max-width: 400px;
+  width: 100%;
+  background: rgba(255,255,255,0.7);
+  border-radius: 30px;
+  padding: 40px 30px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.decor {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  filter: blur(60px);
+}
+
+.decor.top {
+  top: -60px;
+  right: -60px;
+  background: #3b82f6aa;
+}
+
+.decor.bottom {
+  bottom: -60px;
+  left: -60px;
+  background: #14b8a6aa;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.shield {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg,#3b82f6,#06b6d4);
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.login-form .input-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.login-form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 15px;
+  border: 2px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.login-form input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59,130,246,0.3);
+}
+
+.login-form .error {
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  display: block;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(90deg,#3b82f6,#06b6d4);
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.login-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}

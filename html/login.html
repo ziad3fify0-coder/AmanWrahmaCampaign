@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول - حملة أمان ورحمة</title>
+  <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="background">
+      <div class="overlay"></div>
+      <div class="gradient"></div>
+    </div>
+
+    <div class="login-card">
+      <div class="decor top"></div>
+      <div class="decor bottom"></div>
+
+      <div class="login-header">
+        <div class="shield">🛡️</div>
+        <h1>حملة أمان ورحمة</h1>
+        <p>سجل دخولك للوصول إلى محتوى الحملة وتحديثاتها</p>
+      </div>
+
+      <form id="loginForm" class="login-form">
+        <div class="input-group">
+          <label>اسم المستخدم</label>
+          <input type="text" placeholder="أدخل اسم المستخدم" id="username">
+          <span class="error" id="usernameError"></span>
+        </div>
+        <div class="input-group">
+          <label>كلمة المرور</label>
+          <input type="password" placeholder="أدخل كلمة المرور" id="password">
+          <span class="error" id="passwordError"></span>
+        </div>
+        <button type="submit">تسجيل الدخول</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>
